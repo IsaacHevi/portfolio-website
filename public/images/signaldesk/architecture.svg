@@ -1,0 +1,78 @@
+<svg viewBox="0 0 1440 920" width="1440" height="920" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">SignalDesk system architecture</title>
+<desc id="desc">Local Next.js, FastAPI, PostgreSQL and pgvector, Redis and RQ workers, provider adapters, and Mailpit. Dashed connections show optional AI and Stripe test services.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#6d747d"/></marker>
+ <style>
+ .head{font:700 43px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#25272c}
+ .sub{font:400 19px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#535c63}
+ .cap{font:700 15px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:2px;fill:#883b2b}
+ .label{font:700 22px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#25272c}
+ .copy{font:400 16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#566064}
+ .node{fill:#fff;stroke:#d9dcd9}
+ .main{fill:#fff7f3;stroke:#d9a897}
+ .flow{fill:none;stroke:#6d747d;stroke-width:2;marker-end:url(#arrow)}
+ .optional{stroke-dasharray:6 6}
+ </style>
+</defs>
+<rect width="1440" height="920" fill="#f7f6f3"/>
+<rect x="72" y="61" width="44" height="44" rx="9" fill="#ad4b36"/>
+<path d="M81 85H88L92 75L98 90L102 82H108" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="95" class="head">SignalDesk system architecture</text>
+<text x="72" y="139" class="sub">Customer feedback becomes reviewable evidence, product demand, and weekly reports.</text>
+<rect x="55" y="183" width="1330" height="509" rx="18" fill="#eeeeeb" stroke="#dfdfda"/>
+<text x="83" y="221" class="cap">IMPLEMENTED LOCAL STACK</text>
+<!-- Edges are drawn first to preserve the reading order and keep channels behind the nodes. -->
+<path class="flow" d="M322 311H408"/>
+<path class="flow" d="M322 494H375V364H408"/>
+<path class="flow" d="M693 302H798"/>
+<path class="flow" d="M550 369V467H801"/>
+<path class="flow" d="M945 518V565H1060"/>
+<path class="flow" d="M1176 513V390H1030V364"/>
+<path class="flow" d="M1245 618H1268"/>
+<path class="flow" d="M550 511V546"/>
+<path class="flow optional" d="M1110 618V741H958V780"/>
+<path class="flow optional" d="M550 649V780"/>
+<rect class="node" x="84" y="255" width="238" height="115" rx="11"/>
+<text class="label" x="104" y="296">Next.js frontend</text>
+<text class="copy" x="104" y="323">Workspace UI and dashboards</text>
+<text class="copy" x="104" y="344">Same-origin API rewrite</text>
+<rect class="node" x="84" y="435" width="238" height="112" rx="11"/>
+<text class="label" x="104" y="474">Public API</text>
+<text class="copy" x="104" y="501">Scoped keys and webhooks</text>
+<text class="copy" x="104" y="523">OpenAPI and request validation</text>
+<rect class="main" x="410" y="255" width="283" height="115" rx="11"/>
+<text class="label" x="430" y="296">FastAPI backend</text>
+<text class="copy" x="430" y="323">Sessions, roles, and tenant scope</text>
+<text class="copy" x="430" y="344">Evidence, reports, and usage</text>
+<rect class="node" x="800" y="255" width="260" height="110" rx="11"/>
+<text class="label" x="820" y="294">PostgreSQL + pgvector</text>
+<text class="copy" x="820" y="322">Tenant data and job state</text>
+<text class="copy" x="820" y="344">128-dimensional similarity</text>
+<rect class="node" x="410" y="405" width="283" height="110" rx="11"/>
+<text class="label" x="430" y="444">Integration adapters</text>
+<text class="copy" x="430" y="471">CSV, JSON, and connector fixtures</text>
+<text class="copy" x="430" y="493">Transactional intake and quotas</text>
+<rect class="node" x="410" y="548" width="283" height="101" rx="11"/>
+<text class="label" x="430" y="587">Billing adapter</text>
+<text class="copy" x="430" y="614">Local plans and metering</text>
+<text class="copy" x="430" y="636">Signed Stripe test event route</text>
+<rect class="node" x="801" y="412" width="199" height="106" rx="11"/>
+<text class="label" x="821" y="452">Redis / RQ</text>
+<text class="copy" x="821" y="480">Queue and dispatch</text>
+<rect class="main" x="1060" y="513" width="185" height="127" rx="11"/>
+<text class="label" x="1080" y="550">Workers</text>
+<text class="copy" x="1080" y="578" style="font-size:14px">AI provider abstraction</text>
+<text class="copy" x="1080" y="601">Reports and email</text>
+<text class="copy" x="1080" y="624">Retries and progress</text>
+<rect class="node" x="1270" y="545" width="100" height="100" rx="11"/>
+<text class="label" x="1280" y="584" style="font-size:18px">Mailpit</text>
+<text class="copy" x="1280" y="609" style="font-size:13px">Local SMTP</text>
+<text x="83" y="750" class="cap">OPTIONAL PROVIDER BOUNDARIES</text>
+<rect class="node" x="410" y="780" width="283" height="94" rx="11"/>
+<text class="label" x="430" y="817">Stripe test mode</text>
+<text class="copy" x="430" y="844">Optional Checkout and signed events</text>
+<rect class="node" x="799" y="780" width="318" height="94" rx="11"/>
+<text class="label" x="819" y="817">Hosted AI endpoints</text>
+<text class="copy" x="819" y="844">Optional LLM and embedding providers</text>
+</svg>

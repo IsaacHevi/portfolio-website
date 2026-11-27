@@ -1,0 +1,75 @@
+<svg viewBox="0 0 1440 920" width="1440" height="920" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">SupportBridge system architecture</title>
+<desc id="desc">React and TypeScript workspace, FastAPI backend, SQLAlchemy with PostgreSQL and pgvector, Redis and Python worker, local provider fixtures, and optional external OAuth and LLM boundaries.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#6d747d"/></marker>
+ <style>
+ .head{font:700 43px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#25272c}
+ .sub{font:400 19px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#535c63}
+ .cap{font:700 15px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:2px;fill:#883b2b}
+ .label{font:700 22px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#25272c}
+ .copy{font:400 16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#566064}
+ .node{fill:#fff;stroke:#d9dcd9}
+ .main{fill:#fff7f3;stroke:#d9a897}
+ .flow{fill:none;stroke:#6d747d;stroke-width:2;marker-end:url(#arrow)}
+ .optional{stroke-dasharray:6 6}
+ </style>
+</defs>
+<rect width="1440" height="920" fill="#f7f6f3"/>
+<rect x="72" y="61" width="44" height="44" rx="9" fill="#174d3b"/>
+<path d="M82 90V78L94 87L106 78V90" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="95" class="head">SupportBridge system architecture</text>
+<text x="72" y="139" class="sub">Customer conversations, commerce context, grounded AI drafts, and approval-gated actions.</text>
+<rect x="55" y="183" width="1330" height="509" rx="18" fill="#eeeeeb" stroke="#dfdfda"/>
+<text x="83" y="221" class="cap">IMPLEMENTED LOCAL STACK</text>
+<!-- Edges -->
+<path class="flow" d="M322 311H408"/>
+<path class="flow" d="M322 494H375V364H408"/>
+<path class="flow" d="M693 302H798"/>
+<path class="flow" d="M550 369V403"/>
+<path class="flow" d="M550 515V546"/>
+<path class="flow" d="M693 460H801"/>
+<path class="flow" d="M900 518V565H1060"/>
+<path class="flow" d="M1176 513V390H1030V364"/>
+<path class="flow optional" d="M1152 640V780"/>
+<path class="flow optional" d="M550 649V780"/>
+<rect class="node" x="84" y="255" width="238" height="115" rx="11"/>
+<text class="label" x="104" y="296">React + Vite UI</text>
+<text class="copy" x="104" y="323">Three-panel team inbox</text>
+<text class="copy" x="104" y="344">SSE updates and query cache</text>
+<rect class="node" x="84" y="435" width="238" height="112" rx="11"/>
+<text class="label" x="104" y="474">Webhook intake</text>
+<text class="copy" x="104" y="501">HMAC-signed fixture events</text>
+<text class="copy" x="104" y="523">Idempotency keys and replay</text>
+<rect class="main" x="410" y="255" width="283" height="115" rx="11"/>
+<text class="label" x="430" y="296">FastAPI backend</text>
+<text class="copy" x="430" y="323">Org-scoped queries and roles</text>
+<text class="copy" x="430" y="344">SSE stream and audit trail</text>
+<rect class="node" x="800" y="255" width="275" height="110" rx="11"/>
+<text class="label" x="820" y="294">PostgreSQL / SQLite</text>
+<text class="copy" x="820" y="322">Tickets, orders, payments, logs</text>
+<text class="copy" x="820" y="344">pgvector or JSON fallback</text>
+<rect class="node" x="410" y="405" width="283" height="110" rx="11"/>
+<text class="label" x="430" y="444">Provider adapters</text>
+<text class="copy" x="430" y="471">Gmail, Slack, Shopify, Stripe</text>
+<text class="copy" x="430" y="493">Fernet-encrypted credentials</text>
+<rect class="node" x="410" y="548" width="283" height="101" rx="11"/>
+<text class="label" x="430" y="587">Assistant &amp; approvals</text>
+<text class="copy" x="430" y="614">Policy retrieval and tool calls</text>
+<text class="copy" x="430" y="636">Two-admin refund gating</text>
+<rect class="node" x="801" y="412" width="199" height="106" rx="11"/>
+<text class="label" x="821" y="452">Redis queue</text>
+<text class="copy" x="821" y="480">Wake signals and polling</text>
+<rect class="main" x="1060" y="513" width="245" height="127" rx="11"/>
+<text class="label" x="1080" y="550">Background worker</text>
+<text class="copy" x="1080" y="578">Event processing and retries</text>
+<text class="copy" x="1080" y="601">Integration health checks</text>
+<text class="copy" x="1080" y="624">Fixture outbox and audit</text>
+<text x="83" y="750" class="cap">OPTIONAL EXTERNAL BOUNDARIES</text>
+<rect class="node" x="410" y="780" width="283" height="94" rx="11"/>
+<text class="label" x="430" y="817">OAuth &amp; provider APIs</text>
+<text class="copy" x="430" y="844">Gmail, Slack, Shopify, Stripe</text>
+<rect class="node" x="940" y="780" width="365" height="94" rx="11"/>
+<text class="label" x="960" y="817">Hosted LLM endpoints</text>
+<text class="copy" x="960" y="844">Optional OpenAI or Gemini compatible API</text>
+</svg>

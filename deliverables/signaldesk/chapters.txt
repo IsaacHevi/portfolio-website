@@ -1,0 +1,10 @@
+00:00 The product
+01:03 Feedback evidence
+01:52 CSV ingestion
+02:58 Themes and sentiment
+03:39 Prioritization
+04:32 Reports and delivery
+05:24 Workspace boundaries
+06:03 Subscription limits
+06:39 API and webhooks
+07:43 The decision

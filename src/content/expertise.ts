@@ -1,0 +1,15 @@
+export const expertise = [
+  { title: "Programming languages", description: "Application logic, data querying and systems fundamentals.", technologies: ["Python", "JavaScript", "TypeScript", "C", "C++", "SQL"] },
+  { title: "Frontend engineering", description: "Accessible interfaces, reusable components and responsive web applications.", technologies: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS"] },
+  { title: "Backend engineering", description: "Business rules, application services and background processing.", technologies: ["Node.js", "Express", "Django", "Flask", "FastAPI"] },
+  { title: "Mobile development", description: "Cross-platform application interfaces and API integration.", technologies: ["React Native"] },
+  { title: "Database engineering", description: "Schema design, data integrity, migrations and query performance.", technologies: ["PostgreSQL", "MySQL", "MongoDB"] },
+  { title: "AI and model integration", description: "Model-backed features, retrieval and structured extraction with outputs that can be checked.", technologies: ["OpenAI API"] },
+  { title: "Agents and automation", description: "Workflow orchestration, approval steps and recovery when automated work fails.", technologies: ["Human-in-the-loop workflows", "Document processing"] },
+  { title: "API and systems integration", description: "Interfaces between applications with consistent contracts and predictable failure handling.", technologies: ["REST APIs", "Webhooks", "Third-party integrations"] },
+  { title: "Cloud and deployment", description: "Repeatable environments, deployment configuration and release preparation.", technologies: ["AWS", "Docker"] },
+  { title: "Software architecture", description: "Service boundaries, data ownership and decisions documented for the next release.", technologies: ["Application architecture", "Codebase refactoring"] },
+  { title: "Testing and quality assurance", description: "Validate critical user journeys, data changes and integration failures before a release.", technologies: ["Automated testing", "Regression testing"] },
+  { title: "Security and reliability", description: "Protect access, identify production risks and address performance bottlenecks.", technologies: ["Authentication", "Authorization", "Performance optimization"] },
+  { title: "Developer tooling", description: "Versioned changes, practical debugging and documentation that helps the next developer.", technologies: ["Git", "Debugging", "Technical documentation"] },
+] as const;
